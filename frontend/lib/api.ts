@@ -1,0 +1,2 @@
+const base=process.env.NEXT_PUBLIC_API_URL??"http://localhost:8000/api/v1";
+export async function chat(message:string){const token=localStorage.getItem("aegis_token");const r=await fetch(`${base}/assistant/chat`,{method:"POST",headers:{"Content-Type":"application/json",Authorization:`Bearer ${token}`},body:JSON.stringify({message})});if(!r.ok)throw new Error((await r.json()).detail??"Assistant unavailable");return r.json()}

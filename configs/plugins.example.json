@@ -1,0 +1,1 @@
+{"name":"calendar-adapter","version":"1.0.0","permissions":["calendar.read","calendar.write"],"entrypoint":"plugins.calendar:register"}
